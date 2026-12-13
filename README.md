@@ -72,7 +72,7 @@ On 15 November 2026, identity, governing law, and courts were filled, and Andrew
 - Done (default) — setup fee refund rule: stage-based (fully refundable before work starts; 50% after work starts but before publish; non-refundable after publish, except where a law requires otherwise). Statutory rights preserved. Andrew to confirm.
 - Done (default) — Signature quote terms: 30-day validity; 50% deposit via Stripe credited toward final price; quote states features included; features not in quote are a new quote. Andrew to confirm.
 - Done (default) — prices exclude tax; tax added where required and shown before payment. Andrew to confirm.
-- Done (default) — card statement descriptor: THE BIG DAY. Andrew to confirm.
+- Done — card statement descriptor: ZULUBRANDS* BIGDAY or ZULU BRANDS (ZULUBRANDS BIGDAY for subscriptions), set 13 December 2026 to match Stripe (earlier: THE BIG DAY default, then REINHARD).
 
 ### Storage and retention
 
