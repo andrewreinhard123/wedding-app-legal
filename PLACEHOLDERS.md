@@ -8,7 +8,7 @@ Draft date: 15 November 2026. These pages are not in force. Do not publish this 
 
 ## Identity and contact
 
-- [x] **Operator** — Andrew Reinhard, a sole proprietor doing business as "The Big Day". No LLC. Not "Andrew & Melissa Reinhard". Filled 15 November 2026. Pages: all.
+- [x] **Operator** — Zulu Brands LLC, a Texas limited liability company. Not "Andrew & Melissa Reinhard". Filled 15 November 2026; changed from sole proprietor to Zulu Brands LLC 13 December 2026 (Andrew’s decision). Pages: all.
 - [x] **Business address** — 148 Coleto Trail, Bastrop, TX 78602, US. Filled 15 November 2026. Pages: privacy, terms, refunds, and support. Home names the operator and does not repeat the street.
 - [x] **Contact email** — thebigday.support@gmail.com. Andrew confirmed this inbox. The optional second-email placeholder was removed. No second email. Filled 15 November 2026. Pages: all.
 

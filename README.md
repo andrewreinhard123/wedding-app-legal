@@ -51,7 +51,7 @@ On 15 November 2026, identity, governing law, and courts were filled, and Andrew
 
 ### Identity and contact
 
-- Done — operator: Andrew Reinhard, a sole proprietor doing business as “The Big Day”. No LLC. Not “Andrew & Melissa Reinhard”.
+- Done — operator: Zulu Brands LLC, a Texas limited liability company (changed 13 December 2026, Andrew’s decision; was a sole proprietor DBA “The Big Day”). Not “Andrew & Melissa Reinhard”.
 - Done — business address: 148 Coleto Trail, Bastrop, TX 78602, US.
 - Done — contact email: thebigday.support@gmail.com. Andrew confirmed this inbox. The optional second-email placeholder was removed. No second email.
 
@@ -112,6 +112,6 @@ Filled as defaults on 15 November 2026 (Andrew to confirm):
 
 ## Facts this draft deliberately does not invent
 
-No effective date. No second support email. No phone number committed (support.html uses the {{SUPPORT_PHONE}} placeholder, filled at publish time). No registered LLC. No registered trademark claim. No claim that Standard Contractual Clauses are already signed with every processor. No DMCA designated agent (Andrew decided not to register one).
+No effective date. No second support email. No phone number committed (support.html uses the {{SUPPORT_PHONE}} placeholder, filled at publish time). No registered trademark claim. No claim that Standard Contractual Clauses are already signed with every processor. No DMCA designated agent (Andrew decided not to register one).
 
 Filled on 15 November 2026: identity, address, governing law, courts, contact email, and the remaining policy defaults in PLACEHOLDERS.md. Support policy confirmed directly by Andrew on 15 November 2026. Contact email changed to thebigday.support@gmail.com and the DMCA TODO resolved on 16 November 2026.
